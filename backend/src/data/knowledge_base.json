@@ -1,0 +1,72 @@
+{
+    "IT": [
+        {
+            "id": "use_case_it_1",
+            "title": "Cloud Migration Accelerator",
+            "description": "Accelerate legacy system migration to AWS/Azure with 30% cost reduction.",
+            "painPoints": [
+                "Legacy Infrastructure",
+                "High Maintenance Costs",
+                "Scalability Issues"
+            ]
+        },
+        {
+            "id": "use_case_it_2",
+            "title": "Cybersecurity Audit & Hardening",
+            "description": "Comprehensive security assessment to prevent ransomware and data breaches.",
+            "painPoints": [
+                "Data Breach Risk",
+                "Compliance Issues",
+                "Remote Work Vulnerabilities"
+            ]
+        }
+    ],
+    "Healthcare": [
+        {
+            "id": "use_case_hc_1",
+            "title": "Patient Data Interoperability",
+            "description": "Seamless integration of EHR systems using FHIR standards.",
+            "painPoints": [
+                "Siloed Data",
+                "Inefficient Patient Care",
+                "Regulatory Compliance"
+            ]
+        }
+    ],
+    "Finance": [
+        {
+            "id": "use_case_fin_1",
+            "title": "AI-Driven Fraud Detection",
+            "description": "Real-time transaction monitoring to reduce fraud by 99%.",
+            "painPoints": [
+                "Fraud Loss",
+                "Manual Audits",
+                "Slow Transaction Processing"
+            ]
+        }
+    ],
+    "Retail": [
+        {
+            "id": "use_case_ret_1",
+            "title": "Omnichannel Inventory Management",
+            "description": "Unified inventory visibility across online and offline stores.",
+            "painPoints": [
+                "Stockouts",
+                "Overstocking",
+                "Disjointed Customer Experience"
+            ]
+        }
+    ],
+    "Manufacturing": [
+        {
+            "id": "use_case_mfg_1",
+            "title": "Predictive Maintenance IoT",
+            "description": "IoT sensors to predict machinery failure before it happens.",
+            "painPoints": [
+                "Downtime",
+                "Repair Costs",
+                "Supply Chain Disruption"
+            ]
+        }
+    ]
+}
